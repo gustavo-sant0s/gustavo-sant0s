@@ -2,6 +2,8 @@
 
 Sou formado em **Análise e Desenvolvimento de Sistemas** e estou em transição para a área de **Dados**. Tenho experiência com SQL Server, Power BI e Python, e foco em transformar dados em insights que apoiem a tomada de decisão.
 
+[![Portfólio](https://img.shields.io/badge/🌐%20Portfólio-gustavo--sant0s.github.io-63b3ed?style=for-the-badge)](https://gustavo-sant0s.github.io)
+
 ---
 
 ## 🛠️ Stack & Ferramentas
@@ -10,6 +12,8 @@ Sou formado em **Análise e Desenvolvimento de Sistemas** e estou em transição
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
